@@ -1,0 +1,20 @@
+﻿{
+  "name": "openclaw-short-scifi-novel-pack",
+  "version": "1.0.0",
+  "description": "Five AI-powered skills for writing original short sci-fi stories in different sub-genres",
+  "author": "Skills Company",
+  "license": "MIT",
+  "skillsmp": {
+    "type": "skill-pack",
+    "tier": "premium",
+    "price": 12,
+    "skills": [
+      "skills/space-adventure-writer",
+      "skills/time-travel-story-writer",
+      "skills/dystopian-story-writer",
+      "skills/first-contact-story-writer",
+      "skills/robot-ai-story-writer"
+    ]
+  }
+}
+
